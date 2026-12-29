@@ -7,73 +7,52 @@ Desde 2023 diseño y desarrollo interfaces para productos digitales. Me especial
 
 [Portfolio](https://trece.ar/portfolio) · [LinkedIn](https://www.linkedin.com/in/aylen-frisoli/) · [aylen@trece.ar](mailto:aylen@trece.ar)
 
-## Experiencia en TreceAR
+## Productos que desarrollé en TreceAR
 
-**[Hilding Ohlsson](https://hildingohlsson.ar/)** · Plataforma inmobiliaria
-
-Maqueté el buscador y las fichas de propiedades. Integré las pantallas de acceso de clientes y administradores con el sistema de autenticación.
-
-<details>
-<summary>Ver captura de Hilding Ohlsson</summary>
-
-[![Buscador de propiedades de Hilding Ohlsson](assets/Hilding-Ohlsson.jpg)](https://hildingohlsson.ar/)
-
-</details>
-
-**[Miel Tostadores](https://mieltostadores.com/tienda)** · E-commerce
-
-Desarrollé el flujo de compra con Mercado Pago y el panel para consultar pedidos y reembolsos. En la [página de inicio](https://mieltostadores.com/) armé dos carruseles con Alpine.js.
-
-<details>
-<summary>Ver captura de Miel Tostadores</summary>
-
-[![Catálogo y filtros de la tienda de Miel Tostadores](assets/Miel-Tostadores.jpg)](https://mieltostadores.com/tienda)
-
-</details>
-
-**[Turnitos](https://turnitos.app/)** · Reservas online
-
-Diseñé y desarrollé el recorrido de reserva, desde la elección del servicio hasta la confirmación del turno. También trabajé en la agenda que usan los profesionales.
-
-<details>
-<summary>Ver captura de Turnitos</summary>
-
-[![Agenda y reservas online en Turnitos](assets/Turnitos-landing.jpg)](https://turnitos.app/)
-
-</details>
-
-**[Brújula Plutónica](https://brujulaplutonica.com/productos)** · Tienda y servicios
-
-Desarrollé la [primera versión del sitio](https://brujulaplutonica.com/) y hoy trabajo en el carrito y las reservas. Mejoré la navegación móvil del área privada y sumé pruebas de regresión.
-
-<details>
-<summary>Ver captura de Brújula Plutónica</summary>
-
-[![Tienda de productos digitales de Brújula Plutónica](assets/Brujula-Plutonica.jpg)](https://brujulaplutonica.com/productos)
-
-</details>
-
-**[Constructora Atlántica](https://www.constructoraatlantica.com.ar/)** · Gestión de obras
-
-Lideré el rediseño del sitio y colaboré en el panel de Filament que permite al equipo publicar obras y fotos sin editar código.
-
-<details>
-<summary>Ver captura de Constructora Atlántica</summary>
-
-[![Portada de Constructora Atlántica con plano animado](assets/Constructora-Atlantica.jpg)](https://www.constructoraatlantica.com.ar/)
-
-</details>
-
-**[TreceAR](https://trece.ar/)** · Sitio de la agencia
-
-Diseñé y desarrollé el sitio de la agencia. Implementé la navegación con Alpine.js y el formulario de contacto con Livewire.
-
-<details>
-<summary>Ver captura de TreceAR</summary>
-
-[![TreceAR, desarrollo web y software a medida](assets/TreceAR.png)](https://trece.ar/)
-
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hildingohlsson.ar/"><img src="assets/Hilding-Ohlsson.jpg" alt="Buscador de propiedades de Hilding Ohlsson" width="100%"></a>
+<h3><a href="https://hildingohlsson.ar/">Hilding Ohlsson</a></h3>
+Maqueté el buscador, las fichas de inmuebles y las vistas de operaciones. Integré las pantallas de acceso para usuarios y administradores con el sistema de autenticación.
+<p><sub>Laravel · Livewire · Alpine.js · Tailwind CSS</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://mieltostadores.com/tienda"><img src="assets/Miel-Tostadores.jpg" alt="Catálogo y filtros de la tienda de Miel Tostadores" width="100%"></a>
+<h3><a href="https://mieltostadores.com/tienda">Miel Tostadores</a></h3>
+Desarrollé el flujo de compra y el panel de clientes. En la <a href="https://mieltostadores.com/">página de inicio</a> creé dos carruseles para explorar los cafés y conocer las donaciones a refugios de animales.
+<p><sub>Livewire · Alpine.js · Tailwind CSS · Mercado Pago</sub></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://turnitos.app/"><img src="assets/Turnitos-landing.jpg" alt="Agenda y reservas online en Turnitos" width="100%"></a>
+<h3><a href="https://turnitos.app/">Turnitos</a></h3>
+Diseñé y desarrollé el perfil público donde cada cliente elige un servicio y reserva un horario. También trabajé en la agenda que usan los profesionales para gestionar sus turnos.
+<p><sub>Blade · Livewire · Alpine.js · Tailwind CSS</sub></p>
+</td>
+<td valign="top">
+<a href="https://brujulaplutonica.com/productos"><img src="assets/Brujula-Plutonica.jpg" alt="Tienda de productos digitales de Brújula Plutónica" width="100%"></a>
+<h3><a href="https://brujulaplutonica.com/productos">Brújula Plutónica</a></h3>
+Desarrollé la <a href="https://brujulaplutonica.com/">primera versión del sitio</a> y hoy trabajo en el catálogo, el carrito y las reservas. Mejoré la navegación móvil del área privada y sumé pruebas de regresión para compras y turnos.
+<p><sub>Laravel · Filament · Livewire · Tailwind CSS</sub></p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://www.constructoraatlantica.com.ar/"><img src="assets/Constructora-Atlantica.jpg" alt="Portada de Constructora Atlántica con plano animado" width="100%"></a>
+<h3><a href="https://www.constructoraatlantica.com.ar/">Constructora Atlántica</a></h3>
+Lideré el rediseño visual y de navegación. Participé en la arquitectura y maquetación del panel que permite al equipo publicar obras y subir fotos sin editar código.
+<p><sub>Laravel · Filament · Alpine.js · Tailwind CSS</sub></p>
+</td>
+<td valign="top">
+<a href="https://trece.ar/"><img src="assets/TreceAR.png" alt="TreceAR, desarrollo web y software a medida" width="100%"></a>
+<h3><a href="https://trece.ar/">TreceAR</a></h3>
+Definí la estructura visual y desarrollé el sitio de la agencia. Implementé la navegación, las microinteracciones y el formulario de contacto para que los visitantes puedan consultar por un proyecto sin recargar la página.
+<p><sub>Laravel · Livewire · Alpine.js · Tailwind CSS</sub></p>
+</td>
+</tr>
+</table>
 
 ## Tecnologías
 
