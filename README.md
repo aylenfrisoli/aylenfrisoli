@@ -7,7 +7,7 @@ Desde 2023 diseño y desarrollo interfaces para productos digitales. Me especial
 
 [Portfolio](https://trece.ar/portfolio) · [LinkedIn](https://www.linkedin.com/in/aylen-frisoli/) · [aylen@trece.ar](mailto:aylen@trece.ar)
 
-## Productos que desarrollé en TreceAR
+## Proyectos Destacados
 
 <table>
 <tr>
