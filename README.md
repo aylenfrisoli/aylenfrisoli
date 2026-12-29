@@ -3,7 +3,7 @@
 **Frontend Developer con perfil Full Stack**<br>
 **Cofundadora de [TreceAR](https://trece.ar/) · Buenos Aires, Argentina**
 
-Desde 2023 diseño y desarrollo interfaces para productos digitales. Me especializo en flujos de compra, reservas y gestión de cuentas.
+Hace más de tres años que diseño y desarrollo sitios web, tiendas online y plataformas SaaS en TreceAR. Me involucro desde el diseño de las primeras pantallas hasta la integración con el backend. Trabajo con React, TypeScript y Tailwind CSS, y uso Claude Code y GitHub Copilot como apoyo para desarrollar y revisar código.
 
 [Portfolio](https://trece.ar/portfolio) · [LinkedIn](https://www.linkedin.com/in/aylen-frisoli/) · [aylen@trece.ar](mailto:aylen@trece.ar)
 
