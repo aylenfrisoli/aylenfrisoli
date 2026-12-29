@@ -1,8 +1,9 @@
 # ¡Hola! Soy Aylu 🌻
 
-**Frontend Developer con perfil Full Stack · Cofundadora de [TreceAR](https://trece.ar)**
+**Frontend Developer con perfil Full Stack**<br>
+**Cofundadora de [TreceAR](https://trece.ar/) · Buenos Aires, Argentina**
 
-Desde 2023 diseño y desarrollo interfaces para productos digitales. Trabajo desde Buenos Aires, Argentina, y me especializo en flujos de compra, reservas y gestión de cuentas.
+Desde 2023 diseño y desarrollo interfaces para productos digitales. Me especializo en flujos de compra, reservas y gestión de cuentas.
 
 [Portfolio](https://trece.ar/portfolio) · [LinkedIn](https://www.linkedin.com/in/aylen-frisoli/) · [aylen@trece.ar](mailto:aylen@trece.ar)
 
